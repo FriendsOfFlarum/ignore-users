@@ -67,7 +67,8 @@
         "fof/byobu": "^2.0.0",
         "fof/split": "^2.0.0",
         "flarum/messages": "*",
-        "flarum/flags": "*"
+        "flarum/flags": "*",
+        "flarum/mcp": "^2.1.0"
     },
     "autoload-dev": {
         "psr-4": {
